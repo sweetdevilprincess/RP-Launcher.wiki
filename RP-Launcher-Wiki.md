@@ -1,5 +1,3 @@
-# Welcome to RP Launcher Wiki
-
 An advanced roleplay launcher for Claude Code with intelligent automation, prompt caching, and background analysis.
 
 ## 🎯 Quick Links
